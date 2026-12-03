@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Dejaswini/chasseur-de-bugs/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/Dejaswini/chasseur-de-bugs/tree/master/0066-plus-one) |
 | [0169-majority-element](https://github.com/Dejaswini/chasseur-de-bugs/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Dejaswini/chasseur-de-bugs/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
@@ -46,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Dejaswini/chasseur-de-bugs/tree/master/0347-top-k-frequent-elements) |
+## Math
+|  |
+| ------- |
+| [0066-plus-one](https://github.com/Dejaswini/chasseur-de-bugs/tree/master/0066-plus-one) |
 <!---LeetCode Topics End-->
